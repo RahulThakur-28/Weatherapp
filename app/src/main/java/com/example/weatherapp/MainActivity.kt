@@ -19,7 +19,6 @@ import weatherapp
 import java.text.SimpleDateFormat
 import java.util.Locale
 
-//1ba7b5f5b85318de85febec14c59fc4d  // api id
 
 
 class MainActivity : AppCompatActivity() {
@@ -71,9 +70,9 @@ class MainActivity : AppCompatActivity() {
     private fun fetchWeatherData(cityName: String) {
         val retrofit= Retrofit.Builder()
             .addConverterFactory(GsonConverterFactory.create())
-            .baseUrl("https://api.openweathermap.org/data/2.5/")
+            .baseUrl("your_app_base_url")
             .build().create(ApiInterface::class.java)
-        val response = retrofit.getWeatherData(cityName,"1ba7b5f5b85318de85febec14c59fc4d","metric")
+        val response = retrofit.getWeatherData(cityName,"your_app_id_here","metric")
          response.enqueue(object : Callback<weatherapp>{
              override fun onResponse(
                  call: Call<weatherapp?>,
