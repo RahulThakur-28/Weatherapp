@@ -30,9 +30,9 @@ A modern Android Weather Application that fetches real-time weather data using R
 
 ## 📸 Screenshots
 
-![Screen1](./images/screen1.png)
+![Screen1](./images/screen1.png.png)
 
-![Screen2](./images/screen2.png)
+![Screen2](./images/screen2.png.png)
 ---
 
 ## ⚙️ Setup Instructions
