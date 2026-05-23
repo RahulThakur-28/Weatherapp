@@ -28,12 +28,11 @@ A modern Android Weather Application that fetches real-time weather data using R
 
 ## 📱 Screenshots
 
-## 📱 Screenshots
+## 📸 Screenshots
 
-<p align="center">
-  <img src="images/screen1.png" width="250"/>
-  <img src="images/screen2.png" width="250"/>
-</p>
+![Screen1](./images/screen1.png)
+
+![Screen2](./images/screen2.png)
 ---
 
 ## ⚙️ Setup Instructions
