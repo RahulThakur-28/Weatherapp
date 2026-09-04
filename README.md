@@ -1,7 +1,7 @@
 # 🌦 Weather App for Android
 
 
-A modern Android Weather Application that fetches real-time weather data using REST APIs. Built with Kotlin and follows clean architecture principles.
+A modern Android Weather Application which fetches real-time weather data using REST APIs. Built with Kotlin and follows clean architecture principles.
 
 ---
 
